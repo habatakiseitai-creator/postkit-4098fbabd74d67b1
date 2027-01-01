@@ -1,0 +1,21 @@
+{
+  "name": "羽ばたき 投稿キット",
+  "short_name": "投稿キット",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#EFF2FA",
+  "theme_color": "#364F8F",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
